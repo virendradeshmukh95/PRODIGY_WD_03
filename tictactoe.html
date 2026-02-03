@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="tictactoe.css">
+</head>
+<body>
+
+<div class="game-container">
+
+  <h2>Tic Tac Toe</h2>
+
+  <!-- MODE SELECTION -->
+  <div class="modes">
+    <button onclick="selectMode('pvp')">Player vs Player</button>
+    <button onclick="selectMode('ai')">Player vs AI</button>
+  </div>
+
+  <!-- PLAYER INPUTS -->
+  <div class="players">
+    <input id="playerX" placeholder="Player 1 Name">
+    <input id="playerO" placeholder="Player 2 Name">
+  </div>
+
+  <p id="status">Select Mode to Start</p>
+
+  <!-- BOARD -->
+  <div class="board">
+    <div class="cell" data-index="0"></div>
+    <div class="cell" data-index="1"></div>
+    <div class="cell" data-index="2"></div>
+    <div class="cell" data-index="3"></div>
+    <div class="cell" data-index="4"></div>
+    <div class="cell" data-index="5"></div>
+    <div class="cell" data-index="6"></div>
+    <div class="cell" data-index="7"></div>
+    <div class="cell" data-index="8"></div>
+  </div>
+
+  <button class="reset" onclick="resetGame()">Reset</button>
+</div>
+
+<script src="tictactoe.js"></script>
+</body>
+</html>
